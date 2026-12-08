@@ -35,13 +35,13 @@
 ;;;;;;;;;;;
 ;; Org-modern - Beautiful org-mode display
 ;;;;;;;;;;;
-(use-package
- org-modern
- :ensure t
- :hook (org-mode . org-modern-mode)
- :config
- (setq org-modern-star 'replace)
- (setq org-modern-hide-stars t))
+;; (use-package
+;;  org-modern
+;;  :ensure t
+;;  :hook (org-mode . org-modern-mode)
+;;  :config
+;;  (setq org-modern-star 'replace)
+;;  (setq org-modern-hide-stars t))
 
 ;;;;;;;;;;;
 ;; Org-babel - Execute code blocks
